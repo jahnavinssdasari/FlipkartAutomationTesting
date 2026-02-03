@@ -155,7 +155,7 @@ public class FlipkartTest {
             System.out.println("   Newest First Selected: " + (isNewestSelected ? "YES" : "NO"));
             System.out.println("=".repeat(60));
             
-            System.out.println("\n" + browserName.toUpperCase() + " TEST COMPLETED SUCCESSFULLY!\n");
+            System.out.println("\n" + browserName.toUpperCase() + " TEST COMPLETED SUCCESSFULLY Yayy!\n");
             
         } catch (Exception e) {
             System.out.println("\n TEST FAILED IN " + browserName.toUpperCase() +
